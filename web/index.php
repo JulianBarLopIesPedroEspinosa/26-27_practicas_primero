@@ -1,6 +1,8 @@
 <?php
 include_once(dirname(__FILE__) . "/cabecera.php");
-//Controlador
+// ------------------------------------------------------------------
+// CONTROLADOR
+// ------------------------------------------------------------------
 
 $barra = [
 
@@ -10,8 +12,9 @@ $barra = [
     ]
 ];
 
-
-//dibuja la plantilla de la vista
+// ------------------------------------------------------------------
+// VISTA
+// ------------------------------------------------------------------
 inicioCabecera("APLICACION PRIMER TRIMESTRE");
 cabecera();
 finCabecera();
@@ -20,7 +23,7 @@ cuerpo();  //llamo a la vista
 finCuerpo();
 // **********************************************************
 
-//vista
+
 function cabecera()
 {
 
