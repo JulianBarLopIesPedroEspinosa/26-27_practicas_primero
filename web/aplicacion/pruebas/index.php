@@ -35,7 +35,8 @@ function cuerpo()
         <br><br>
         <a href="basicas.php">Funcionamiento basico</a> <br>
         <a href="indexFunciones.php">Funciones</a> <br>  
-        <a href="pagformulario.php">FormularioPeticionesRespuesta</a>      
+        <a href="pagformulario.php">Formulario Peticiones Respuesta</a>      
+        <a href="pruebaBD.php">Prueba BBDD</a>  
 
     </main>
 <?php
